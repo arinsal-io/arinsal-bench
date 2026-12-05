@@ -1,0 +1,6 @@
+out/
+history/
+target/
+_build/
+deps/
+__pycache__/
